@@ -8,7 +8,7 @@
       "🎯 Ideal for exams & tech interviews",
       "⚡ Quick, interactive practice anytime"
     ],
-    "playStoreLink": "https://play.google.com/store/search?q=pub%3AAB%20Tech%20Labs&c=apps"
+    "playStoreLink": "https://play.google.com/store/apps/details?id=com.abtech.progquiz&pcampaignid=web_share"
   },
   {
   "name": "AptiX",
@@ -19,6 +19,37 @@
     "🎯 Placement, GATE & exam prep",
     "⚡ Fast timed practice anywhere"
   ],
-  "playStoreLink": "https://play.google.com/store/search?q=pub%3AAB%20Tech%20Labs&c=apps"
+  "playStoreLink": "https://play.google.com/store/apps/details?id=com.abtech.aptix&pcampaignid=web_share"
+},{
+  "name": "HydrateMe",
+  "logoPath": "images/hydrateme_logo.png",
+  "description": [
+    "💧 One-tap glass/bottle logging & progress ring",
+    "⏰ Smart reminders with auto-stop & active hours",
+    "📊 60-day history, averages & light/dark mode",
+    "🔒 No sign-up; 100% on-device privacy"
+  ],
+  "playStoreLink": "https://play.google.com/store/apps/details?id=com.abtech.hydrateme&pcampaignid=web_share"
+},{
+  "name": "TeaTime",
+  "logoPath": "images/teatime_logo.png",
+  "description": [
+    "☕ Quick-log tea & coffee (100/150/200 ml)",
+    "🍬 Track sugar, caffeine & calories",
+    "⏰ Custom break reminders & daily goals",
+    "📈 Lifetime stats & daily tea facts"
+  ],
+  "playStoreLink": "https://play.google.com/store/apps/details?id=com.abtech.teatime&pcampaignid=web_share"
+},
+{
+  "name": "Nursery Kids",
+  "logoPath": "images/nurserykids_logo.png",
+  "description": [
+    "🎨 ABC, 123, colors, shapes & animal sounds",
+    "🧩 Find It & Match It voice-guided games",
+    "👆 Big tap targets, bounce UI & one-tap Home",
+    "🛡️ Offline-safe; no sign-up, links, or pop-ups"
+  ],
+  "playStoreLink": "https://play.google.com/store/apps/details?id=com.abtech.nurserykids&pcampaignid=web_share"
 }
 ]
