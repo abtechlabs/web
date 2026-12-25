@@ -1,0 +1,24 @@
+[
+  {
+    "name": "ProgQuiz",
+    "logoPath": "images/progquiz_logo.png",
+    "description": [
+      "💻 10+ programming & CS topics",
+      "🧠 1,000+ MCQs (basic to advanced)",
+      "🎯 Ideal for exams & tech interviews",
+      "⚡ Quick, interactive practice anytime"
+    ],
+    "playStoreLink": "https://play.google.com/store/search?q=pub%3AAB%20Tech%20Labs&c=apps"
+  },
+  {
+  "name": "AptiX",
+  "logoPath": "images/aptix_logo.png",
+  "description": [
+    "🧮 Quantitative, logical & verbal drills",
+    "📈 Easy-to-hard graded question sets",
+    "🎯 Placement, GATE & exam prep",
+    "⚡ Fast timed practice anywhere"
+  ],
+  "playStoreLink": "https://play.google.com/store/search?q=pub%3AAB%20Tech%20Labs&c=apps"
+}
+]
