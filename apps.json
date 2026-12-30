@@ -9,7 +9,17 @@
       "⚡ Quick, interactive practice anytime"
     ],
     "playStoreLink": "https://play.google.com/store/apps/details?id=com.abtech.progquiz&pcampaignid=web_share"
-  },
+  },{
+  "name": "DSA 150",
+  "logoPath": "images/dsa150_logo.png",
+  "description": [
+    "💻 150 curated DSA problems across 13 patterns",
+    "🧠 Pattern-based learning (easy to hard)",
+    "🎯 Ideal for coding interviews & placements",
+    "🔥 Daily goals, streaks & progress tracking"
+  ],
+  "playStoreLink": "https://play.google.com/store/apps/details?id=com.abtech.dsa150&pcampaignid=web_share"
+},
   {
   "name": "HydrateMe",
   "logoPath": "images/hydrateme_logo.png",
